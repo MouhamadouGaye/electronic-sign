@@ -1,0 +1,139 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html> -->
+
+<!-- this is the first smooth------------------------------------ -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Signature Pad App</title>
+    <style>
+      canvas {
+        border: 2px solid black;
+        display: block;
+        margin: 10px auto;
+        cursor: crosshair;
+      }
+      .controls {
+        text-align: center;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align: center">✍️ Draw your signature</h2>
+    <canvas id="signature-canvas" width="500" height="200"></canvas>
+    <div class="controls">
+      <button id="clear-btn">Clear</button>
+      <button id="save-btn">Save to PDF</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html> -->
+
+<!-- this is the socond  -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DocuSign-Level Signature Pad</title>
+    <style>
+      canvas {
+        border: 2px solid black;
+        display: block;
+        margin: 20px auto;
+        cursor: crosshair;
+      }
+      .controls {
+        text-align: center;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align: center">✍️ Signature Pad (Smooth 2025)</h2>
+    <canvas id="signature-canvas" width="600" height="200"></canvas>
+    <div class="controls">
+      <button id="clear-btn">Clear</button>
+      <button id="save-btn">Save to PDF</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Signature App</title>
+    <style>
+      canvas {
+        border: 1px solid black;
+        margin: 10px 0;
+        cursor: crosshair;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Sign a PDF</h2>
+
+      <input type="file" id="pdfInput" accept="application/pdf" />
+      <br /><br />
+      <canvas id="signature-canvas" width="400" height="150"></canvas>
+      <br />
+      <button id="clearBtn">Clear Signature</button>
+      <button id="signBtn">Sign & Download PDF</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html> this works-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Signature App</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Sign a PDF</h2>
+
+      <!-- Modern Upload Area -->
+      <div class="upload-area" id="uploadArea">
+        <input type="file" id="pdfInput" accept="application/pdf" />
+        <p id="uploadText">Drag & Drop your PDF here or click to upload</p>
+        <div class="uploaded-check" id="uploadedCheck">✔ Uploaded!</div>
+      </div>
+
+      <!-- Signature Canvas -->
+      <canvas id="signature-canvas" width="400" height="150"></canvas>
+
+      <!-- Buttons -->
+      <div class="buttons">
+        <button id="clearBtn">Clear Signature</button>
+        <button id="signBtn">Sign & Download PDF</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
